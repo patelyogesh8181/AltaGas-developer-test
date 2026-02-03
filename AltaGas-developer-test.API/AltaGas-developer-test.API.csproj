@@ -1,0 +1,19 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <RootNamespace>AltaGas_developer_test.API</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Swashbuckle.AspNetCore" Version="6.6.2" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\AltaGas-developer-test.Application\AltaGas-developer-test.Application.csproj" />
+    <ProjectReference Include="..\AltaGas-developer-test.Infrastructure\AltaGas-developer-test.Infrastructure.csproj" />
+  </ItemGroup>
+
+</Project>

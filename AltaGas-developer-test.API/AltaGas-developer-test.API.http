@@ -1,0 +1,6 @@
+@AltaGas_developer_test.API_HostAddress = http://localhost:5264
+
+GET {{AltaGas_developer_test.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

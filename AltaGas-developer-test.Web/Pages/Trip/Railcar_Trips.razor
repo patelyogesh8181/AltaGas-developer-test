@@ -1,0 +1,86 @@
+﻿@page "/"
+@using AltaGas_developer_test.Application
+@using AltaGas_developer_test.Application.Common
+@inject HttpClient Http
+
+<h3>Railcar_Trips</h3>
+
+<div class="container-fluid mt-4">
+    <!-- File Upload Section -->
+    <div>
+        <div>
+            <div>
+                <label for="fileInput" class="form-label">Select CSV File</label>
+                <InputFile id="fileInput" OnChange="OnFileSelected" accept=".csv" class="form-control" />
+                <small class="form-text text-muted">
+                    Please select a CSV file containing equipment event data.
+                </small>
+            </div>
+        </div>
+    </div>
+
+    <!-- Trips Display Section -->
+    <br />
+    <div>
+        <div>
+            <h5 class="mb-0">
+                Equipment Trips
+            </h5>
+        </div>
+        <div>
+            <div class="table-responsive">
+                <table class="">
+                    <thead>
+                        <tr>
+                            <th>Equipment ID</th>
+                            <th>Origin</th>
+                            <th>Destination</th>
+                            <th>start date/time</th>
+                            <th>end date/time</th>
+                            <th>total trip hours</th>
+                            <th></th>
+                        </tr>
+                    </thead>
+                    <tbody>
+
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+</div>
+
+@code {
+    protected override async Task OnInitializedAsync()
+    {
+        // TODO: Binding on initialization logic here, Call the API to get existing trips and bind to the table
+
+        // try {
+        // perform operation
+        // }
+        // catch {
+        // handle exception
+        // }
+        // finally {
+        // cleanup resources
+        // }
+    }
+
+    /// <summary>
+    /// Handles file selection and upload.
+    /// </summary>
+    private async Task OnFileSelected(InputFileChangeEventArgs e)
+    {
+        // TODO: On file selected logic here, call the API to upload and process the selected CSV file
+
+        // try {
+        // perform operation
+        // }
+        // catch {
+        // handle exception
+        // }
+        // finally {
+        // cleanup resources
+        // }
+    }
+}
